@@ -8,7 +8,7 @@ import ProfileScreen from './screens/ProfileScreen';
 import ManagerScreen from './screens/ManagerScreen';
 import RiderScreen from './screens/RiderScreen';
 
-const API_URL = 'http://localhost:5000';
+const API_URL = 'https://crave-corner-app.vercel.app';
 
 export default function App() {
   const [user, setUser] = useState(null);
